@@ -1,2 +1,2 @@
 
-[![whitenoise](https://github.com/MfN-Berlin/HIP_Audio_Filters/blob/master/notebook-home/data/whitenoise.wav)](https://github.com/MfN-Berlin/HIP_Audio_Filters/blob/master/notebook-home/data/whitenoise.wav)
+[![whitenoise](https://github.com/MfN-Berlin/HIP_Audio_Filters/blob/master/notebook-home/data/whitenoise.wav)](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/whitenoise.wav)
