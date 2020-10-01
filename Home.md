@@ -9,3 +9,7 @@
 
 |Manatee (*Trichechus manatus*)| The animal audiograms database contains 2 audiograms of manatees in water, however, one audiogram is irregular (hearing damage?). Only [1 audiogram](https://animalaudiograms.museumfuernaturkunde.berlin/audiogram?ids=110) was used here.|![](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/Trichechus_manatus.png) Play: [filtered white noise](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/ft_trichechus_manatus.wav)|
 
+|Orca (*Orcinus orca*)| The animal audiograms database contains [10 audiograms](https://animalaudiograms.museumfuernaturkunde.berlin/audiogram?ids=31,32,63,61,60,58,65,64,62,57) of orcas in water.|![](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/Orcinus_orca.png) Play: [filtered white noise](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/ft_orcinus_orca.wav)|
+
+|Pilot whale (*Globicephala melas*)| The animal audiograms database contains [1 audiogram](https://animalaudiograms.museumfuernaturkunde.berlin/audiogram?ids=51) of a pilot whale in water.|[](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/Globicephala_melas.png) Play: [filtered white noise](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/ft_globicephala_melas.wav)|
+
