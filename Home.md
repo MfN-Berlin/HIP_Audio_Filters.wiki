@@ -1,11 +1,4 @@
 
-[white noise](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/whitenoise.wav)
-
-<audio
-        controls
-        src="https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/whitenoise.wav">
-            Your browser does not support the
-            <code>audio</code> element.
-    </audio>
-
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](http://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE "Video Title")
+| Name of filter | Description | Response |
+|----------------|-------------|----------|
+| Dummy filter   | A filter with flat gain (0dB) to illustrate the algorithm: The filter steps are shown in _blue_. The result of applying the filter to 1 second of white noise in shown in _grey_. | Play: [white noise](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/whitenoise.wav)|
