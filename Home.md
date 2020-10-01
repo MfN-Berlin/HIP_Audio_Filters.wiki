@@ -1,5 +1,5 @@
 
-[whitenoise.wav](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/whitenoise.wav)
+[white noise](https://github.com/MfN-Berlin/HIP_Audio_Filters/raw/master/notebook-home/data/whitenoise.wav)
 
 <audio
         controls
