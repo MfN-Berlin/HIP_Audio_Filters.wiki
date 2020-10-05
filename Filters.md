@@ -1,8 +1,6 @@
 ### Filters summary
 The following filters have been computed from [data in the animal audograms database](animalaudiograms.museumfuernaturkunde.berlin/).
 
-The filter steps are shown in blue. The result of applying the filter to 1 second of white noise is shown in grey.
-
 **Filter definition**
 * As the recordings' sample rate tops at 48 kHz, the highest filter band is 24 kHz. The lowest filter band is at 20Hz, which is a realistic lower limit for a recording.
 * For each EQ band, the audiogram value corresponding to the EQ band is computed by interpolating the audiogram data using a fit function ([loess](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/loess))
@@ -24,7 +22,7 @@ The filter was tested by applying it to a file containing 1 second of white nois
 ### Filter descriptions
 
 Algorithms for each filter can be checked by following the _Filter details_ link for each filter.
-
+The filter steps are shown in blue. The result of applying the filter to 1 second of white noise is shown in grey.
 
 | Name of filter | Description | Response |
 |----------------|-------------|----------|
