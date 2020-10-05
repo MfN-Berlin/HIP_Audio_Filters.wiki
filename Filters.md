@@ -1,4 +1,30 @@
+### Filters summary
 The following filters have been computed from [data in the animal audograms database](animalaudiograms.museumfuernaturkunde.berlin/).
+
+The filter steps are shown in blue. The result of applying the filter to 1 second of white noise is shown in grey.
+
+**Filter definition**
+* As the recordings' sample rate tops at 48 kHz, the highest filter band is 24 kHz. The lowest filter band is at 20Hz, which is a realistic lower limit for a recording.
+* For each EQ band, the audiogram value corresponding to the EQ band is computed by interpolating the audiogram data using a fit function ([loess](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/loess))
+* Values outside the measurements in the audiogram have to be extrapolated to construct the filter (otherwise they would not be filtered)
+* Equalization steps are spaced in 1 octave intervals (there are 10 octaves between 20Hz and 24kHz)
+* For each EQ step, the filter gain is calculated relatively to the best overall hearing performance in the audiogram
+* A bass cutoff is applied at the end (-20dB) to remove frequencies which are lower than the lowest EQ band (20Hz).
+
+**Filter implementation**
+
+The filter is implemented using [sox](http://sox.sourceforge.net/). The sox function `equalizer` is called for each filter band. For all bands, the Q factor is set to 0.7 (almost 2 octaves) for a smoother filter curve.
+
+**Testing the filters**
+
+The filter was tested by applying it to a file containing 1 second of white noise. The result can be checked visually in the following FFT plots. Note that the frequency axis of the plot is linear instead of logarithmic.
+
+[Changelog](https://github.com/MfN-Berlin/HIP_Audio_Filters/wiki/Filters/_history)
+
+### Filter descriptions
+
+Algorithms for each filter can be checked by following the _Filter details_ link for each filter.
+
 
 | Name of filter | Description | Response |
 |----------------|-------------|----------|
