@@ -15,7 +15,7 @@ The filter is implemented using [sox](http://sox.sourceforge.net/). The sox func
 
 **Testing the filters**
 
-The filter was tested by applying it to a file containing 1 second of white noise. The result can be checked visually in the following FFT plots. Note that the frequency axis of the plot is linear instead of logarithmic.
+The filter was tested by applying it to a file containing 1 second of white noise. The result can be checked visually in the following FFT plots. **Note that the frequency axis of the plot is linear (instead of logarithmic as in the audiograms)**.
 
 [Changelog](https://github.com/MfN-Berlin/HIP_Audio_Filters/wiki/Filters/_history)
 
