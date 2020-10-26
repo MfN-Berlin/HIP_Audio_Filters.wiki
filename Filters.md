@@ -1,12 +1,12 @@
 ### Filters summary
-The following filters have been computed from [data in the animal audograms database](animalaudiograms.museumfuernaturkunde.berlin/).
+The following frequency selective weighting filters (A-weighting) have been computed from [data in the animal audograms database](animalaudiograms.museumfuernaturkunde.berlin/).
 
-**Filter definition**
-* As the recordings' sample rate tops at 48 kHz, the highest filter band is 24 kHz. The lowest filter band is at 20Hz, which is a realistic lower limit for a recording.
-* For each EQ band, the audiogram value corresponding to the EQ band is computed by interpolating the audiogram data using a fit function ([loess](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/loess))
+Filters have been derived following the procedure described in Southall et al. (2007). Filters (A-weighting) have been derived from the inverse hearing function across frequencies between 20 Hz and 24 kHz, standardized at 0dB for 1 kHz.
+
+Values have been interpolated from the auditory thresholds of the audiograms by applying a smoothing function ([loess](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/loess))
+
 * Values outside the measurements in the audiogram have to be extrapolated to construct the filter (otherwise they would not be filtered)
 * Equalization steps are spaced in 1 octave intervals (there are 10 octaves between 20Hz and 24kHz)
-* For each EQ step, the filter gain is calculated relatively to the best overall hearing performance in the audiogram
 * A bass cutoff is applied at the end (-20dB) to remove frequencies which are lower than the lowest EQ band (20Hz).
 
 **Filter implementation**
