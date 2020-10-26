@@ -1,11 +1,11 @@
 ### Filters summary
 The following frequency selective weighting filters (A-weighting) have been computed from [data in the animal audograms database](animalaudiograms.museumfuernaturkunde.berlin/).
 
-Filters have been derived following the procedure described in Southall et al. (2007). Filters (A-weighting) have been derived from the inverse hearing function across frequencies between 20 Hz and 24 kHz, standardized at 0dB for 1 kHz.
+Filters have been derived following the procedure described in Southall et al. (2007). Filters (A-weighting) have been derived from the inverse hearing function across frequencies between 20 Hz and 24 kHz, standardized at 0dB for the frequency range of best hearing.
 
 Values have been interpolated from the auditory thresholds of the audiograms by applying a smoothing function ([loess](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/loess))
 
-* Values outside the measurements in the audiogram have to be extrapolated to construct the filter (otherwise they would not be filtered)
+* Values outside the hearing range (-80 dB) have to be eliminated (otherwise they would not be filtered). In cases were the audiogram does not cover the whole range, the hearing threshold curve in the audiogram has to be extrapolated to construct the filter 
 * Equalization steps are spaced in 1 octave intervals (there are 10 octaves between 20Hz and 24kHz)
 * A bass cutoff is applied at the end (-20dB) to remove frequencies which are lower than the lowest EQ band (20Hz).
 
