@@ -1,24 +1,13 @@
 ### Filters summary
 Filters have been derived following the procedure described in Southall et al. (2007), appendix A, Frequency-selective weighting, p. 500. These filters take into account the flattening of equal loudness perception at at high and low frequencies. Analogous to C-weighting used for weighting loud sounds as perceived by human ears, Southall et al. (2007) construct "M-weighting" curves suited for weighting the perception of loudness by marine mammals. Compared to filters based solely on the inverse absolute hearing threshold function (i.e. inverse hearing thresholds as in audiograms), M-weighting is flatter within the functional hearing range. M-weighting rolls-off at 12dB per octave (as does C-weighting), but contrary to C-weighting, the roll-of is symmetrical at both ends of the hearing range. Therefore, M-weighting results in less filtering at lower frequencies.
 
+**Filter implementation**
+
 The procedure for computing an M-filter has been implemented as follows:
 
 1. Determine the functional hearing range. This range has been define by Southall et al. (2007) as the range within -80dB of lowest threshold. For each species, if data can be obtained from the animal audiograms database, then the functional hearing range is computed from one or more combined audiograms. If no audiogram of the species is available, then the threholds are obtained from the functional hearing group estimated by Southall et al. (2007) table 2, p. 430.
-2.
-
-The following frequency selective weighting filters have been computed from [data in the animal audiograms database](animalaudiograms.museumfuernaturkunde.berlin/).
-
- Filters (A-weighting) have been derived from the inverse hearing function across frequencies between 20 Hz and 24 kHz, standardized at 0dB for the frequency range of best hearing.
-
-Values have been interpolated from the auditory thresholds of the audiograms by applying a smoothing function ([loess](https://www.rdocumentation.org/packages/stats/versions/3.6.2/topics/loess))
-
-* Values outside the hearing range (-80 dB) have to be eliminated (otherwise they would not be filtered). In cases were the audiogram does not cover the whole range, the hearing threshold curve in the audiogram has to be extrapolated to construct the filter 
-* Equalization steps are spaced in 1 octave intervals (there are 10 octaves between 20Hz and 24kHz)
-* A bass cutoff is applied at the end (-20dB) to remove frequencies which are lower than the lowest EQ band (20Hz).
-
-**Filter implementation**
-
-The filter is implemented using [sox](http://sox.sourceforge.net/). The sox function `equalizer` is called for each filter band. For all bands, the Q factor is set to 0.7 (almost 2 octaves) for a smoother filter curve.
+2. A filter with weights spaced by 1 octave is constructed. The weighting curve within the functional hearing range is flat and normalized at 0dB. Above and below the functional hearing range, the filter has a roll-off of 12dB/octave.
+3. The filter is implemented using [Sox](http://sox.sourceforge.net/). The Sox function `equalizer` is called for each filter weight. For all equalizer bands, the Q factor is set to 0.7 (almost 2 octaves) for a smoother filter curve. Sox is a Unix compatible command-line audio tool. Therefore the process can be scripted and applied to groups of files automatically. Frequencies up to 24kHz are filtered, as the sampling rate of the recordings does not allow filtering beyond this limits.
 
 **Testing the filters**
 
