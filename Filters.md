@@ -10,7 +10,7 @@ The procedure for computing an M-filter has been implemented as follows:
 
 # Filter descriptions
 
-Algorithms for each filter can be checked by following the _Filter details_ link for each filter.
+Algorithms for each filter can be checked by following the _Filter details_ link for each filter. Right-click on images to enlarge.
 
 ## Generic filters
 
